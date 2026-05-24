@@ -1,0 +1,76 @@
+.footer {
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+  padding: 40px 0;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.footer-role {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.footer-nav-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: var(--text-muted);
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: all var(--transition);
+}
+
+.footer-nav-btn:hover {
+  color: var(--gold);
+  background: var(--bg3);
+}
+
+.footer-copy {
+  text-align: right;
+}
+
+.footer-copy p {
+  font-size: 12px;
+  color: var(--text-dim);
+}
+
+.footer-email {
+  font-size: 12px;
+  color: var(--gold);
+  margin-top: 4px;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .footer-inner { flex-direction: column; text-align: center; }
+  .footer-copy { text-align: center; }
+  .footer-nav { justify-content: center; }
+}

@@ -1,0 +1,110 @@
+.skills-section { background: var(--bg); }
+
+.skills-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  margin-top: 56px;
+  align-items: start;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-tag {
+  padding: 9px 18px;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 500;
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  cursor: default;
+  transition: all var(--transition);
+}
+
+.skill-tag:hover {
+  background: var(--gold-dim);
+  border-color: rgba(201,168,76,0.35);
+  color: var(--gold2);
+  transform: translateY(-2px);
+}
+
+/* Tool Images */
+.tool-images {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.tool-img-card {
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  aspect-ratio: 1;
+  cursor: default;
+}
+
+.tool-img-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.tool-img-card:hover img { transform: scale(1.08); }
+
+.tool-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(13,15,20,0.85), transparent 50%);
+  display: flex;
+  align-items: flex-end;
+  padding: 12px;
+}
+
+.tool-overlay span {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--white);
+}
+
+/* Expertise bars */
+.expertise-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.exp-bar-row {}
+
+.exp-bar-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.exp-bar-track {
+  height: 6px;
+  background: var(--bg3);
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+.exp-bar-fill {
+  height: 100%;
+  background: linear-gradient(to right, var(--gold), var(--gold2));
+  border-radius: 100px;
+  transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (max-width: 900px) {
+  .skills-layout { grid-template-columns: 1fr; }
+}
