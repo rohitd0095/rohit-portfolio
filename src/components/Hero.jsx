@@ -54,7 +54,7 @@ export default function Hero() {
               <span className="stat-num">4+</span>
               <span className="stat-label">Years Experience</span>
             </div>
-            <div className="stat-divider" />
+            {/* <div className="stat-divider" /> */}
             <div className="stat">
               <span className="stat-num">30+</span>
               <span className="stat-label">Projects Handled</span>
@@ -63,7 +63,7 @@ export default function Hero() {
               <span className="stat-num">3+</span>
               <span className="stat-label">High Rise Projects Completed</span>
             </div>
-            <div className="stat-divider" />
+            {/* <div className="stat-divider" /> */}
             <div className="stat">
               <span className="stat-num">2</span>
               <span className="stat-label">Companies Served</span>
