@@ -56,8 +56,12 @@ export default function Hero() {
             </div>
             <div className="stat-divider" />
             <div className="stat">
-              <span className="stat-num">10+</span>
+              <span className="stat-num">30+</span>
               <span className="stat-label">Projects Handled</span>
+            </div>
+             <div className="stat">
+              <span className="stat-num">3+</span>
+              <span className="stat-label">High Rise Projects Completed</span>
             </div>
             <div className="stat-divider" />
             <div className="stat">
